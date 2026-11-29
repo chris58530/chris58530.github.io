@@ -17,4 +17,4 @@ Live at https://chris58530.github.io
 | `games.html` | 遊戲 |
 | `about.html` | 關於我、接案合作 |
 
-四頁共用 `assets/site.css` 和 `assets/site.js`，聯絡區和頁尾每頁都有。舊的單頁錨點（例如 `/#famesim`）會自動轉到對應分頁。
+四頁共用 `assets/site.css` 和 `assets/site.js`，頁尾的聯絡區每頁都有。頁面由 HTML 直接編輯，沒有建置步驟。舊的單頁錨點（例如 `/#famesim`）會自動轉到對應分頁。

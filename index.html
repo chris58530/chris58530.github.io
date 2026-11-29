@@ -1,245 +1,116 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Chris Su (小仔), an indie developer from Taiwan making happy little apps: BeaverNote, 曬日子, BeaverKit and games built in Unity.">
+<title>ChrisSu</title>
+<meta name="description" content="Chris Su (小仔), an indie developer from Taiwan making happy little apps: 曬日子 FameSim, BeaverNote, BeaverKit and games built in Unity.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chris58530.github.io/">
 <meta property="og:title" content="ChrisSu">
-<meta property="og:description" content="Chris Su (小仔), an indie developer from Taiwan making happy little apps: BeaverNote, 曬日子, BeaverKit and games built in Unity.">
+<meta property="og:description" content="Chris Su (小仔), an indie developer from Taiwan making happy little apps: 曬日子 FameSim, BeaverNote, BeaverKit and games built in Unity.">
 <meta property="og:image" content="https://chris58530.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@chris58520">
+<meta name="theme-color" content="#151827">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>ChrisSu</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat:wght@600;700&family=Chiron+GoRound+TC:wght@500;700;900&family=Figtree:wght@400;500;600;700&display=swap">
-<script>(function(){var h=location.hash.slice(1),m={famesim:'apps',beaverkit:'apps',beavernote:'apps',apps:'apps',bench:'apps',oss:'apps',games:'games',about:'about',work:'about'};if(m[h])location.replace(m[h]+'.html'+(h===m[h]?'':'#'+h));})();</script>
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=5">
+<script>(function(){var h=location.hash.slice(1),m={famesim:'apps',beaverkit:'apps',beavernote:'apps',apps:'apps',bench:'apps',oss:'apps',games:'games',about:'about',work:'about',contact:'about'};if(m[h])location.replace(m[h]+'.html'+(h===m[h]?'':'#'+h));})();</script>
+<script>try{var l=localStorage.getItem('lang');if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.documentElement.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant':'en';}catch(e){document.documentElement.dataset.lang='zh';}</script>
 </head>
 <body>
-<div id="site" data-lang="en">
-  <div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en" lang="en">Skip to content</span></a>
+<header class="bar">
+  <div class="bar-in">
+    <a class="me" href="index.html"><img src="assets/me.jpg" alt="" width="32" height="32">ChrisSu</a>
+    <nav class="pages" aria-label="Pages">
+      <a href="index.html" aria-current="page"><span class="zh">首頁</span><span class="en" lang="en">Home</span></a>
+      <a href="apps.html"><span class="zh">App</span><span class="en" lang="en">Apps</span></a>
+      <a href="games.html"><span class="zh">遊戲</span><span class="en" lang="en">Games</span></a>
+      <a href="about.html"><span class="zh">關於</span><span class="en" lang="en">About</span></a>
+    </nav>
+    <button class="lang" type="button" id="lang"><span class="zh">EN</span><span class="en" lang="en">中文</span></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="hero-text">
+    <h1><span class="zh">嗨，我是小仔。<br>我做讓人開心的<br>App 和小遊戲。</span><span class="en" lang="en">Hi, I’m Chris.<br>I make happy little apps and games.</span></h1>
+    <p class="intro"><span class="zh">台灣的獨立開發者。一個人做 iPhone App 和網頁工具，也跟小團隊一起用 Unity 做遊戲。</span><span class="en" lang="en">An indie developer from Taiwan. I build iPhone apps and web tools on my own, and make Unity games with small teams.</span></p>
+    <div class="now" id="now">
+      <span class="pulse" aria-hidden="true"></span>
+      <p><span class="now-k"><span class="zh">最近在忙</span><span class="en" lang="en">Right now</span></span><span id="now-text"><span class="zh">做讓人開心的小 App</span><span class="en" lang="en">Building happy little apps</span></span></p>
+    </div>
+  </div>
+  <div class="screen" aria-label="Projects">
+    <div class="grid">
+        <a class="app-ico" href="apps.html#famesim" style="--i:0"><span class="tile"><img src="assets/famesim.webp" alt="" width="72" height="72"></span><span class="name"><span class="zh">曬日子</span><span class="en" lang="en">FameSim</span></span></a>
+        <a class="app-ico" href="apps.html#beavernote" style="--i:1"><span class="tile"><img src="assets/beavernote.webp" alt="" width="72" height="72"></span><span class="name"><span class="zh">BeaverNote</span><span class="en" lang="en">BeaverNote</span></span></a>
+        <a class="app-ico" href="apps.html#beaverkit" style="--i:2"><span class="tile"><img src="assets/beaverkit.webp" alt="" width="72" height="72"></span><span class="name"><span class="zh">BeaverKit</span><span class="en" lang="en">BeaverKit</span></span></a>
+        <a class="app-ico" href="games.html#bearwarrior" style="--i:3"><span class="tile"><img src="assets/games/bw-badge.webp" alt="" width="72" height="72"></span><span class="name"><span class="zh">Bear Warrior</span><span class="en" lang="en">Bear Warrior</span></span></a>
+        <a class="app-ico" href="games.html#snekgame" style="--i:4"><span class="tile"><img src="assets/games/snekgame.webp" alt="" width="72" height="72"></span><span class="name"><span class="zh">SnekGame</span><span class="en" lang="en">SnekGame</span></span></a>
+        <a class="app-ico" href="games.html#zombiecity" style="--i:5"><span class="tile"><img src="assets/games/zombiecity.webp" alt="" width="72" height="72"></span><span class="name"><span class="zh">ZombieCity</span><span class="en" lang="en">ZombieCity</span></span></a>
+        <a class="app-ico" href="apps.html#onlyyou" style="--i:6"><span class="tile"><img src="assets/onlyyou.webp" alt="" width="72" height="72"><i class="dot" title="開發中"></i></span><span class="name"><span class="zh">OnlyYou</span><span class="en" lang="en">OnlyYou</span></span></a>
+        <a class="app-ico" href="apps.html#littleforest" style="--i:7"><span class="tile"><img src="assets/games/littleforest.webp" alt="" width="72" height="72"><i class="dot" title="開發中"></i></span><span class="name"><span class="zh">小森記</span><span class="en" lang="en">LittleForest</span></span></a>
+        <a class="app-ico" href="apps.html#thock" style="--i:8"><span class="tile"><span class="glyph" aria-hidden="true">÷</span><i class="dot" title="開發中"></i></span><span class="name"><span class="zh">Thock</span><span class="en" lang="en">Thock</span></span></a>
+    </div>
+    <p class="screen-note"><span class="zh">黃點是還在開發中的作品</span><span class="en" lang="en">Yellow dot: still in the works</span></p>
+    <div class="dock">
+      <a href="https://x.com/chris58520" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a>
+      <a href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3"/></svg></a>
+      <a href="https://github.com/chris58530" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+      <a href="mailto:chris58530@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
 
-  <div class="nav-wrap">
-    <nav class="nav" aria-label="Main">
-      <a class="logo" href="index.html" aria-label="ChrisSu, home">
-        <span class="logo-face"><img src="assets/me.jpg?v=shades" alt="" width="40" height="40"></span>
-        <span class="logo-text">ChrisSu<small>小仔</small></span>
-      </a>
-      <div class="nav-links">
-        <a href="index.html" aria-current="page"><span class="en">Home</span><span class="zh" lang="zh-Hant">首頁</span></a>
-        <a href="apps.html"><span class="en">Apps</span><span class="zh" lang="zh-Hant">App</span></a>
-        <a href="games.html"><span class="en">Games</span><span class="zh" lang="zh-Hant">遊戲</span></a>
-        <a href="about.html"><span class="en">About</span><span class="zh" lang="zh-Hant">關於我</span></a>
+<section class="shelf" aria-labelledby="shelf-h">
+  <h2 id="shelf-h" class="visually-hidden"><span class="zh">分類</span><span class="en" lang="en">Sections</span></h2>
+  <a class="row" href="apps.html">
+    <span class="row-name">App</span>
+    <span class="row-what"><span class="zh">曬日子、BeaverNote、BeaverKit，還有三款開發中的新作和開源工具</span><span class="en" lang="en">FameSim, BeaverNote, BeaverKit, three new ones in progress, and open-source tools</span></span>
+    <span class="row-count"><span class="zh">3 款上線</span><span class="en" lang="en">3 live</span></span>
+  </a>
+  <a class="row" href="games.html">
+    <span class="row-name"><span class="zh">遊戲</span><span class="en" lang="en">Games</span></span>
+    <span class="row-what"><span class="zh">跟小團隊一起用 Unity 做的遊戲，加上可以直接在瀏覽器玩的小實驗</span><span class="en" lang="en">Unity games made with small teams, plus experiments you can play in the browser</span></span>
+    <span class="row-count"><span class="zh">4 款</span><span class="en" lang="en">4 games</span></span>
+  </a>
+  <a class="row" href="about.html">
+    <span class="row-name"><span class="zh">關於</span><span class="en" lang="en">About</span></span>
+    <span class="row-what"><span class="zh">我是誰、怎麼做東西，還有可以一起做什麼</span><span class="en" lang="en">Who I am, how I work, and what we could build together</span></span>
+    <span class="row-count"><span class="zh">接案中</span><span class="en" lang="en">Open to work</span></span>
+  </a>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="say">
+      <h2><span class="zh">想聊聊？</span><span class="en" lang="en">Say hi</span></h2>
+      <p><span class="zh">私訊 X 或 Instagram 最快，談案子就寄信。</span><span class="en" lang="en">DMs on X or Instagram are fastest. For projects, send an email.</span></p>
+      <div class="mail">
+        <a href="mailto:chris58530@gmail.com">chris58530@gmail.com</a>
+        <button type="button" class="copy" data-copy="chris58530@gmail.com"><span class="zh">複製</span><span class="en" lang="en">Copy</span></button>
       </div>
-      <div class="nav-actions">
-        <button class="lang" id="lang-toggle" type="button" aria-label="切換成中文"><span class="en" lang="zh-Hant">中文</span><span class="zh" lang="en">EN</span></button>
-        <a class="nav-cta" href="#contact"><span class="en">Say hi</span><span class="zh" lang="zh-Hant">聯絡我</span></a>
-      </div>
+      <ul class="social">
+        <li><a href="https://x.com/chris58520" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://github.com/chris58530" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+    <nav class="legal" aria-label="App support">
+      <p><span class="zh">App 支援與隱私權</span><span class="en" lang="en">App support &amp; privacy</span></p>
+      <a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">FameSim</span></a>
+      <a href="apps.html#beavernote">BeaverNote</a>
+      <a href="apps.html#beaverkit">BeaverKit</a>
     </nav>
   </div>
-
-  <main id="top">
-
-    <!-- HERO -->
-    <section class="hero" id="hero">
-      <div class="wrap">
-        <div class="hero-text">
-          <p class="hello"><span class="en">hey there! I'm Chris, a.k.a. 小仔</span><span class="zh" lang="zh-Hant">嗨！我是小仔 Chris</span></p>
-          <h1>
-            <span class="en">
-              <span class="w" style="--i:0">I</span> <span class="w" style="--i:1">make</span> <span class="w tag tag-white" style="--i:2">happy little</span>
-              <span class="w" style="--i:3">apps</span> <span class="w" style="--i:4">&amp;</span> <span class="w tag tag-orange" style="--i:5">games.</span>
-            </span>
-            <span class="zh" lang="zh-Hant">
-              <span class="w" style="--i:0">我做</span><span class="w tag tag-white" style="--i:1">讓人開心</span><span class="w" style="--i:2">的</span><br>
-              <span class="w" style="--i:3">App&nbsp;和</span><span class="w tag tag-orange" style="--i:4">遊戲</span><span class="w" style="--i:5">。</span>
-            </span>
-          </h1>
-          <p class="lede">
-            <span class="en">I'm an indie developer from Taiwan. I design, build and ship iPhone apps and web tools on my own, and make games with small teams. Whatever I build, the goal is the same: make your day a little lighter.</span>
-            <span class="zh" lang="zh-Hant">我是來自台灣的獨立開發者，一個人做 iPhone App 和網頁工具，也和小團隊一起做遊戲。不管做什麼，目標都一樣：讓你的一天輕鬆一點。</span>
-          </p>
-          <div class="ctas">
-            <a class="btn btn-ink" href="apps.html"><span class="en">See my apps</span><span class="zh" lang="zh-Hant">看我的作品</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
-            <a class="btn" href="about.html#work"><span class="en">Work with me</span><span class="zh" lang="zh-Hant">找我合作</span></a>
-          </div>
-          <p class="hint">
-            <span class="en">psst… you can drag the icons around</span><span class="zh" lang="zh-Hant">偷偷說：圖示都可以拖來拖去</span>
-            <svg viewBox="0 0 64 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 26c14 8 34 6 50-14"/><path d="M44 10l10 1-2 10"/></svg>
-          </p>
-        </div>
-
-        <div class="hero-art" id="stage">
-          <button class="photo" id="poke" type="button" aria-label="Say hi to Chris">
-            <img src="assets/me.jpg?v=shades" alt="Chris Su" width="1254" height="1254">
-            <span class="cap"><span class="en">that's me!</span><span class="zh" lang="zh-Hant">這是我！</span></span>
-          </button>
-          <div class="badge-ring" aria-hidden="true">
-            <svg viewBox="0 0 200 200"><defs><path id="ringPath" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><text><textPath href="#ringPath" textLength="474" lengthAdjust="spacing">APPS ✦ GAMES ✦ MADE IN TAIWAN ✦</textPath></text></svg>
-            <b>✦</b>
-          </div>
-          <div class="bubble" id="bubble" aria-live="polite"><span class="en">Hi! I'm Chris. Poke my photo.</span><span class="zh" lang="zh-Hant">嗨！我是小仔，戳一下照片。</span></div>
-
-          <div class="stk badge" style="--x:82%;--y:0%;--w:15%;--r:12deg;--d:22;--t:5.2s;--delay:.5s" data-go="apps.html#famesim" title="曬日子 FameSim"><img src="assets/famesim.webp" alt="FameSim app icon" width="256" height="256"></div>
-          <div class="stk badge" style="--x:-7%;--y:24%;--w:15%;--r:-10deg;--d:-18;--t:4.6s;--delay:.6s" data-go="apps.html#beaverkit" title="BeaverKit"><img src="assets/beaverkit.webp" alt="BeaverKit app icon" width="256" height="256"></div>
-          <div class="stk badge round" style="--x:85%;--y:38%;--w:17%;--r:6deg;--d:16;--t:5.8s;--delay:.7s" data-go="games.html" title="Bear Warrior"><img src="assets/games/bw-badge.webp" alt="Bear Warrior" width="300" height="300"></div>
-          <div class="stk badge" style="--x:-5%;--y:52%;--w:14%;--r:8deg;--d:-14;--t:5.4s;--delay:.8s" data-go="apps.html#beavernote" title="BeaverNote"><img src="assets/beavernote.webp" alt="BeaverNote app icon" width="256" height="256"></div>
-          <div class="stk badge" style="--x:84%;--y:64%;--w:14%;--r:-6deg;--d:12;--t:6s;--delay:.9s" data-go="apps.html#bench" title="OnlyYou"><img src="assets/onlyyou.webp" alt="OnlyYou app icon" width="256" height="256"></div>
-          <div class="stk cut" style="--x:-9%;--y:74%;--w:21%;--r:-6deg;--d:-10;--t:6.2s;--delay:1s"><img src="assets/mascots/paopao-cheer.webp" alt="Paopao, the FameSim mascot, cheering" width="300" height="300"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- MARQUEE -->
-    <div class="bands" aria-hidden="true">
-      <div class="band band-b"><div class="track">
-        <span>SwiftUI <i>✦</i></span><span>React <i>✦</i></span><span>Widgets <i>✦</i></span><span>Live Activities <i>✦</i></span><span>In-app purchases <i>✦</i></span><span>App Review survivor <i>✦</i></span><span>Unity <i>✦</i></span><span>Made in Taiwan <i>✦</i></span>
-        <span>SwiftUI <i>✦</i></span><span>React <i>✦</i></span><span>Widgets <i>✦</i></span><span>Live Activities <i>✦</i></span><span>In-app purchases <i>✦</i></span><span>App Review survivor <i>✦</i></span><span>Unity <i>✦</i></span><span>Made in Taiwan <i>✦</i></span>
-      </div></div>
-      <div class="band band-a"><div class="track">
-        <span>BeaverNote <i>✦</i></span><span>曬日子 FameSim <i>✦</i></span><span>Bear Warrior <i>✦</i></span><span>BeaverKit <i>✦</i></span><span>PonPon Puppet <i>✦</i></span><span>SnekGame <i>✦</i></span><span>ZombieCity <i>✦</i></span><span>OnlyYou <i>✦</i></span>
-        <span>BeaverNote <i>✦</i></span><span>曬日子 FameSim <i>✦</i></span><span>Bear Warrior <i>✦</i></span><span>BeaverKit <i>✦</i></span><span>PonPon Puppet <i>✦</i></span><span>SnekGame <i>✦</i></span><span>ZombieCity <i>✦</i></span><span>OnlyYou <i>✦</i></span>
-      </div></div>
-    </div>
-
-    <!-- STATS -->
-    <section class="stats-sec" aria-label="Numbers">
-      <div class="wrap">
-        <div class="stats">
-          <div class="stat" style="--r:-2deg"><span class="num" data-to="2">2</span><p><span class="en">apps live on the App Store</span><span class="zh" lang="zh-Hant">款 App 在 App Store 上架</span></p></div>
-          <div class="stat" style="--r:1.5deg"><span class="num" data-to="4">4</span><p><span class="en">team games built in Unity</span><span class="zh" lang="zh-Hant">款和團隊一起用 Unity 做的遊戲</span></p></div>
-          <div class="stat" style="--r:-1deg"><span class="num" data-to="3900" data-suffix="+">3,900+</span><p><span class="en">commits on GitHub</span><span class="zh" lang="zh-Hant">個 GitHub commit</span></p></div>
-          <div class="stat" style="--r:2deg"><span class="num" data-to="175">175</span><p><span class="en">countries &amp; regions can download my apps</span><span class="zh" lang="zh-Hant">個國家與地區下載得到我的 App</span></p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TODAY -->
-    <section class="section today" id="today">
-      <div class="wrap">
-        <div class="head">
-          <h2 class="h2"><span class="en">What I'm up to</span><span class="zh" lang="zh-Hant">我最近在忙什麼</span></h2>
-          <p><span class="en">Updated as I build. Leave a comment on my latest post and see what happens.</span><span class="zh" lang="zh-Hant">邊做邊更新。在最新貼文底下留個言，看看會發生什麼事。</span></p>
-        </div>
-        <div class="today-grid">
-          <div class="now-card">
-            <span class="now-tag"><i aria-hidden="true"></i><span class="en">Right now</span><span class="zh" lang="zh-Hant">現在</span></span>
-            <p class="now-status" id="now-status"><span class="en">Building happy little apps</span><span class="zh" lang="zh-Hant">在做讓人開心的小 App</span></p>
-            <p class="now-when" id="now-when"></p>
-            <ul class="log" id="now-log"></ul>
-            <div class="follow-row"><a class="hot" href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener"><span class="en">My IG</span><span class="zh" lang="zh-Hant">我的 IG</span></a><a href="https://www.instagram.com/paopao.sai/" target="_blank" rel="noopener"><span class="en">曬日子 IG</span><span class="zh" lang="zh-Hant">曬日子 IG</span></a><a href="https://www.threads.com/@paopao.sai" target="_blank" rel="noopener">Threads</a></div>
-          </div>
-          <article class="ig" id="now-post" aria-label="Latest post">
-            <div class="ig-top"><img src="https://saidayapp.web.app/img/icon.png" alt="" width="38" height="38"><div><b>paopao.sai</b><small id="post-when"></small></div><a class="ig-open" id="post-open" href="https://www.instagram.com/paopao.sai/" target="_blank" rel="noopener"><span class="en">View on IG ↗</span><span class="zh" lang="zh-Hant">在 IG 看 ↗</span></a></div>
-            <div class="ig-art" id="post-art"></div>
-            <div class="ig-body">
-              <div class="ig-acts">
-                <button class="heart" id="post-heart" type="button" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.4 7.6 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.6 4.5 7.1-1.8 4.8-9.3 9.4-9.3 9.4Z"/></svg></button>
-                <span class="likes" id="post-likes"></span>
-              </div>
-              <p class="ig-cap" id="post-cap"></p>
-              <ul class="cmts" id="post-cmts" aria-live="polite"></ul>
-              <form class="say-form" id="say-form" autocomplete="off">
-                <label class="en" for="say-in" hidden>Add a comment</label>
-                <input id="say-in" maxlength="80" required>
-                <button type="submit"><span class="en">Post</span><span class="zh" lang="zh-Hant">留言</span></button>
-              </form>
-              <p class="ig-note"><span class="en">Latest post from 曬日子's official IG. The commenters are the app's virtual characters, and that's exactly how the app feels. Your comment stays in your browser. <a href="apps.html#famesim">See 曬日子</a></span><span class="zh" lang="zh-Hant">曬日子官方 IG 的最新一篇。留言的是 App 裡的虛擬角色，App 裡就是這種感覺；你的留言只留在你的瀏覽器。<a href="apps.html#famesim">看看曬日子</a></span></p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 逛逛看 -->
-    <section class="section" id="explore" style="padding-top:0">
-      <div class="wrap">
-        <div class="head">
-          <h2 class="h2"><span class="en">Have a look around</span><span class="zh" lang="zh-Hant">逛逛看</span></h2>
-          <p><span class="en">Everything is sorted into three pages. Pick one.</span><span class="zh" lang="zh-Hant">作品分成三頁，挑一個看。</span></p>
-        </div>
-        <div class="hub-grid">
-          <a class="hub" href="apps.html">
-            <span class="hub-icons"><img src="assets/famesim.webp" alt="" width="56" height="56" loading="lazy"><img src="assets/beavernote.webp" alt="" width="56" height="56" loading="lazy"><img src="assets/beaverkit.webp" alt="" width="56" height="56" loading="lazy"></span>
-            <h3><span class="en">Apps</span><span class="zh" lang="zh-Hant">App</span></h3>
-            <p><span class="en">3 live apps, what's on my workbench, and open-source tools.</span><span class="zh" lang="zh-Hant">3 款上線中的作品、開發中的新作，還有開源工具。</span></p>
-            <span class="go"><span class="en">See apps →</span><span class="zh" lang="zh-Hant">看 App →</span></span>
-          </a>
-          <a class="hub" href="games.html">
-            <span class="hub-icons"><img class="round" src="assets/games/bw-badge.webp" alt="" width="56" height="56" loading="lazy"><img src="assets/games/snekgame.webp" alt="" width="56" height="56" loading="lazy"><img src="assets/games/zombiecity.webp" alt="" width="56" height="56" loading="lazy"></span>
-            <h3><span class="en">Games</span><span class="zh" lang="zh-Hant">遊戲</span></h3>
-            <p><span class="en">4 Unity games made with small teams, plus browser experiments.</span><span class="zh" lang="zh-Hant">4 款和小團隊一起做的 Unity 遊戲，還有瀏覽器小實驗。</span></p>
-            <span class="go"><span class="en">See games →</span><span class="zh" lang="zh-Hant">看遊戲 →</span></span>
-          </a>
-          <a class="hub" href="about.html">
-            <span class="hub-icons"><img class="round" src="assets/me.jpg?v=shades" alt="" width="56" height="56" loading="lazy"></span>
-            <h3><span class="en">About &amp; work</span><span class="zh" lang="zh-Hant">關於與合作</span></h3>
-            <p><span class="en">Who I am, how I work, and what I can build with you.</span><span class="zh" lang="zh-Hant">我是誰、怎麼做事，還有可以一起做什麼。</span></p>
-            <span class="go"><span class="en">About me →</span><span class="zh" lang="zh-Hant">認識我 →</span></span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-      <svg class="plane" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 30 60 6 44 58 32 38Z" fill="#FFFBF4" stroke="#2B1A10" stroke-width="3" stroke-linejoin="round"/><path d="M60 6 32 38l-3 15 9-11" fill="#E8DFD0" stroke="#2B1A10" stroke-width="3" stroke-linejoin="round"/></svg>
-      <div class="wrap">
-        <div>
-          <h2 class="say"><span class="en">Say hi!</span><span class="zh" lang="zh-Hant">來打聲招呼！</span></h2>
-          <p><span class="en">DMs on X or Instagram are the fastest way to reach me. For projects, email works best.</span><span class="zh" lang="zh-Hant">最快是在 X 或 Instagram 私訊我；談案子的話，寄 Email 最好。</span></p>
-          <div class="reach">
-            <a class="btn btn-ink" href="https://x.com/chris58520" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z"/></svg>
-              @chris58520
-            </a>
-            <a class="btn btn-hot" href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>@chris58510</a>
-            <a class="btn" href="https://github.com/chris58530" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
-            <span class="email"><a class="addr" id="email" href="mailto:chris58530@gmail.com">chris58530@gmail.com</a>
-              <button class="copy" type="button" data-copy="email"><span class="idle"><span class="en">Copy</span><span class="zh" lang="zh-Hant">複製</span></span><span class="done"><span class="en">Copied!</span><span class="zh" lang="zh-Hant">已複製！</span></span></button>
-            </span>
-          </div>
-          <p class="also"><span><span class="en">Product accounts on Instagram:</span><span class="zh" lang="zh-Hant">產品的 Instagram：</span></span>
-            <a href="https://www.instagram.com/beavernote/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg><span>@beavernote</span></a>
-            <a href="https://www.instagram.com/beaverkit.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg><span>@beaverkit.io</span></a>
-          </p>
-        </div>
-        <div class="contact-art" aria-hidden="true">
-          <div class="stamp-big">
-            <svg class="spin" viewBox="0 0 200 200"><defs><path id="stampPath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#stampPath" textLength="500" lengthAdjust="spacing">SAY HI ✦ LET'S BUILD SOMETHING ✦</textPath></text></svg>
-            <svg class="env" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="foot">
-    <div class="wrap">
-      <div class="foot-brand">
-        <span><span class="en">© 2026 Chris Su · Made in Taiwan</span><span class="zh" lang="zh-Hant">© 2026 Chris Su · 台灣製作</span></span>
-      </div>
-      <nav aria-label="App support">
-        <span><span class="en">Support &amp; privacy</span><span class="zh" lang="zh-Hant">支援與隱私權</span></span>
-        <a href="apps.html#beavernote">BeaverNote</a>
-        <a href="apps.html#famesim"><span class="en">FameSim</span><span class="zh" lang="zh-Hant">曬日子</span></a>
-        <a href="apps.html#beaverkit">BeaverKit</a>
-        <a href="https://github.com/chris58530" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://x.com/chris58520" target="_blank" rel="noopener">X</a>
-        <a href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener">Instagram</a>
-      </nav>
-    </div>
-  </footer>
-</div>
-
-<script src="assets/site.js?v=2"></script>
+  <p class="copyright"><span class="zh">© 2026 Chris Su，台灣製作</span><span class="en" lang="en">© 2026 Chris Su, made in Taiwan</span></p>
+</footer>
+<script src="assets/site.js?v=5"></script>
 </body>
 </html>
