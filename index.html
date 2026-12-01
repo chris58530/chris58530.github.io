@@ -4,127 +4,160 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ChrisSu</title>
-<meta name="description" content="Chris Su (小仔), an indie developer in Taiwan making iPhone apps, web apps and games: 曬日子 FameSim, BeaverNote, BeaverKit.">
+<meta name="description" content="Chris Su（小仔）的線上小客廳。逛曬日子、BeaverNote 和 BeaverKit，看看雄戰士與 PonPon Puppet，也讀點開發日常。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chris58530.github.io/">
 <meta property="og:title" content="ChrisSu">
-<meta property="og:description" content="Chris Su (小仔), an indie developer in Taiwan making iPhone apps, web apps and games: 曬日子 FameSim, BeaverNote, BeaverKit.">
+<meta property="og:description" content="Chris Su（小仔）的線上小客廳。逛曬日子、BeaverNote 和 BeaverKit，看看雄戰士與 PonPon Puppet，也讀點開發日常。">
 <meta property="og:image" content="https://chris58530.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@chris58520">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#FBF9F4">
+<script src="assets/site.js?v=7"></script>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=6">
-<script>(function(){var h=location.hash.slice(1),m={famesim:'apps',beaverkit:'apps',beavernote:'apps',apps:'apps',bench:'apps',oss:'apps',games:'games',about:'about',work:'about',contact:'about',now:'daily',daily:'daily'};if(m[h])location.replace(m[h]+'.html'+(h===m[h]||h==='bench'||h==='now'?'':'#'+h));})();</script>
-<script>try{var l=localStorage.getItem('lang');if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.documentElement.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant':'en';}catch(e){document.documentElement.dataset.lang='zh';}</script>
+<link rel="stylesheet" href="assets/site.css?v=7">
+<script>
+  const legacySections = {
+    '#apps': 'apps.html', '#famesim': 'apps.html#famesim',
+    '#beavernote': 'apps.html#beavernote', '#beaverkit': 'apps.html#beaverkit',
+    '#games': 'apps.html#games', '#bench': 'apps.html#experiments', '#oss': 'apps.html',
+    '#daily': 'daily.html', '#now': 'daily.html'
+  };
+  const section = legacySections[location.hash];
+  if (section) {
+    const url = new URL(section, location.href);
+    url.search = location.search;
+    location.replace(url);
+  }
+</script>
 </head>
 <body>
-<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en" lang="en">Skip to content</span></a>
+<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en" lang="en">Skip to content</span><span class="ja" lang="ja">本文へ移動</span><span class="ko" lang="ko">본문으로 건너뛰기</span></a>
 <header class="bar">
   <div class="bar-in">
     <a class="me" href="index.html">Chris Su</a>
-    <nav class="pages" aria-label="Pages">
-      <a href="index.html" aria-current="page"><span class="zh">首頁</span><span class="en" lang="en">Home</span></a>
-      <a href="daily.html"><span class="zh">日常</span><span class="en" lang="en">Daily</span></a>
-      <a href="apps.html"><span class="zh">專案</span><span class="en" lang="en">Projects</span></a>
-      <a href="about.html"><span class="zh">關於</span><span class="en" lang="en">About</span></a>
+    <nav class="pages" aria-label="主要導覽">
+      <a href="index.html" aria-current="page"><span class="zh">首頁</span><span class="en" lang="en">Home</span><span class="ja" lang="ja">ホーム</span><span class="ko" lang="ko">홈</span></a>
+      <a href="apps.html"><span class="zh">作品</span><span class="en" lang="en">Work</span><span class="ja" lang="ja">作品</span><span class="ko" lang="ko">작품</span></a>
+      <a href="daily.html"><span class="zh">日常</span><span class="en" lang="en">Daily</span><span class="ja" lang="ja">日々のこと</span><span class="ko" lang="ko">일상</span></a>
     </nav>
-    <button class="lang" type="button" id="lang"><span class="zh">EN</span><span class="en" lang="en">中文</span></button>
+    <div class="preferences">
+      <select id="lang" aria-label="顯示語言">
+        <option value="zh" lang="zh-Hant">繁體中文</option>
+        <option value="en" lang="en">English</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="ko" lang="ko">한국어</option>
+      </select>
+      <button class="theme-switch" id="theme" type="button" aria-label="深色模式" aria-pressed="false">
+        <span class="sky" aria-hidden="true"><span class="orb"></span></span>
+      </button>
+    </div>
   </div>
 </header>
 <main id="main">
 <section class="hero">
-  <img class="hero-pic" src="assets/me.jpg" alt="Chris Su" width="1254" height="1254">
+  <div class="portrait-scene">
+    <div class="snapshot">
+      <img class="hero-pic" src="assets/me.jpg" alt="Chris Su" width="1254" height="1254">
+    </div>
+    <button type="button" class="mascot" aria-label="跟泡泡打招呼">
+      <img class="cheer" src="assets/mascots/paopao-cheer.webp" alt="" width="300" height="300">
+      <img class="hearts" src="assets/mascots/paopao-hearts.webp" alt="" width="240" height="240">
+    </button>
+    <span class="hello" role="status"></span>
+  </div>
   <div class="hero-text">
-    <h1><span class="zh">我是小仔，<br>獨立開發者。</span><span class="en" lang="en">I’m Chris,<br>an indie developer.</span></h1>
-    <p class="intro"><span class="zh">我在台灣做 iPhone App、網頁和遊戲。</span><span class="en" lang="en">I make iPhone apps, web apps and games in Taiwan.</span></p>
-    <div class="cta">
-      <a class="btn" href="https://x.com/chris58520" target="_blank" rel="noopener"><span class="zh">在 X 追蹤我</span><span class="en" lang="en">Follow me on X</span></a>
-      <a class="btn ghost" href="about.html#work"><span class="zh">找我合作</span><span class="en" lang="en">Work with me</span></a>
-    </div>
-    <p class="also"><span><span class="zh">也在：</span><span class="en" lang="en">Also on:</span></span><a href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/chris58530" target="_blank" rel="noopener">GitHub</a></p>
+    <h1><span class="zh">嗨，歡迎來逛逛，<span class="hero-name">我是 <a class="name-mark" href="#about">Chris</a>。</span></span><span class="en" lang="en">Hi, I’m <a class="name-mark" href="#about">Chris</a>.</span><span class="ja" lang="ja">ようこそ。<a class="name-mark" href="#about">Chris</a> です。</span><span class="ko" lang="ko">반가워요. 저는 <a class="name-mark" href="#about">Chris</a>예요.</span></h1>
+    <p class="intro"><span class="zh">平常做遊戲和前端。這裡是我的線上小客廳，放作品，也記點生活。</span><span class="en" lang="en">I make games and websites. This little living room is where I keep my work and everyday notes.</span><span class="ja" lang="ja">普段はゲームとウェブを作っています。ここは、作品と日々の記録を置いている僕の小さな居間です。</span><span class="ko" lang="ko">게임과 웹을 만들어요. 여기는 제 작업과 소소한 일상을 모아 둔 작은 온라인 거실이에요.</span></p>
   </div>
 </section>
 
-<section class="sec daily" aria-labelledby="daily-h">
-  <div class="daily-intro">
-    <h2 id="daily-h"><span class="zh">日常</span><span class="en" lang="en">Daily</span></h2>
-    <p><span class="zh">我最近在做的事。</span><span class="en" lang="en">What I’m working on lately.</span></p>
-    <a class="more" href="daily.html"><span class="zh">看全部日常 →</span><span class="en" lang="en">See all updates →</span></a>
-  </div>
-  <div class="daily-feed">
-    <div class="now">
-      <span class="now-k"><span class="zh">現在</span><span class="en" lang="en">Now</span><span id="now-date"></span></span>
-      <span id="now-text"><span class="zh">在做 App</span><span class="en" lang="en">Building apps</span></span>
-    </div>
-    <ul class="log" id="log" data-limit="3"></ul>
+<section class="picks" aria-labelledby="picks-h">
+  <h2 id="picks-h" class="section-title"><span class="zh">最近想分享的</span><span class="en" lang="en">What I’d like to share</span><span class="ja" lang="ja">いま見てほしいもの</span><span class="ko" lang="ko">요즘 나누고 싶은 것</span></h2>
+  <div class="pick-grid">
+    <a class="saiday-pick" href="https://saidayapp.web.app/" data-site-en="https://saidayapp.web.app/en/" aria-labelledby="saiday-title saiday-go">
+      <div class="pick-copy">
+        <h3 id="saiday-title"><span class="zh">曬日子</span><span class="en" lang="en">SaiDay</span><span class="ja" lang="ja">SaiDay</span><span class="ko" lang="ko">SaiDay</span></h3>
+        <p><span class="zh">一本像社群的私密日記。就算只貼一杯咖啡，泡泡也會跑來留言。</span><span class="en" lang="en">A private diary where even a coffee photo gets a reply from Paopao.</span><span class="ja" lang="ja">SNSみたいな自分だけの日記。コーヒーの写真を1枚載せるだけで、パオパオがひとこと返してくれます。</span><span class="ko" lang="ko">SNS처럼 쓰는 나만의 일기장이에요. 커피 사진 한 장에도 파오파오가 댓글을 남겨요.</span></p>
+        <span class="site-entry" id="saiday-go"><span class="zh">逛曬日子官網</span><span class="en" lang="en">Visit the website</span><span class="ja" lang="ja">公式サイトへ</span><span class="ko" lang="ko">공식 사이트 보기</span> <span aria-hidden="true">↗</span></span>
+      </div>
+      <div class="saiday-art">
+        <img class="saiday-phone" src="assets/shots/saiday-feed-zh.webp" data-src-en="assets/shots/saiday-feed-en.webp" alt="曬日子裡的一篇咖啡日記和角色留言" data-alt-en="A coffee diary entry and character comments in SaiDay" data-alt-ja="SaiDayのコーヒー日記とキャラクターのコメント" data-alt-ko="SaiDay에 올린 커피 일기와 캐릭터 댓글" width="480" height="1043">
+        <img class="saiday-paopao" src="assets/mascots/paopao-phone.png" alt="" width="560" height="560">
+      </div>
+    </a>
+    <article class="film-pick">
+      <a class="film-cover" href="https://www.instagram.com/reel/Df4XkgPI7rB/">
+        <img src="assets/shots/saiday-best-post.jpg" alt="" width="800" height="1000">
+        <span class="film-overlay">
+          <span class="film-kind"><span class="zh">曬日子短片</span><span class="en" lang="en">SaiDay short film</span><span class="ja" lang="ja">SaiDayのショート動画</span><span class="ko" lang="ko">SaiDay 단편 영상</span></span>
+          <strong><span class="zh">年度最佳貼文</span><span class="en" lang="en">Post of the Year</span><span class="ja" lang="ja">今年のベスト投稿</span><span class="ko" lang="ko">올해 최고의 게시물</span></strong>
+          <span class="film-action"><span class="zh">在 Instagram 看短片</span><span class="en" lang="en">Watch on Instagram</span><span class="ja" lang="ja">Instagramで見る</span><span class="ko" lang="ko">Instagram에서 보기</span> <span aria-hidden="true">↗</span></span>
+        </span>
+      </a>
+      <a class="film-account" href="https://www.instagram.com/paopao.sai/">Instagram · @paopao.sai <span aria-hidden="true">↗</span></a>
+    </article>
   </div>
 </section>
-
-<section class="sec" aria-labelledby="proj-h">
-  <div class="sec-head">
-    <h2 id="proj-h"><span class="zh">專案</span><span class="en" lang="en">Projects</span></h2>
-    <p><span class="zh">已經上線的作品。</span><span class="en" lang="en">Things that are live.</span></p>
+<section class="home-shelf" aria-labelledby="shelf-h">
+  <div class="section-line">
+    <h2 id="shelf-h" class="section-title"><span class="zh">其他作品</span><span class="en" lang="en">More of my work</span><span class="ja" lang="ja">ほかの作品</span><span class="ko" lang="ko">다른 작업들</span></h2>
+    <a class="more" href="apps.html"><span class="zh">全部作品 →</span><span class="en" lang="en">All work →</span><span class="ja" lang="ja">作品一覧 →</span><span class="ko" lang="ko">작품 전체 보기 →</span></a>
   </div>
-  <div class="cards">
-    <article class="card" style="--tint:#FDE8F3">
-      <img src="assets/famesim.webp" alt="" width="72" height="72">
-      <h3><a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">FameSim</span></a></h3>
-      <p><span class="zh">放心曬，這裡沒有真人。</span><span class="en" lang="en">Post freely. No real people here.</span></p>
-      <a class="btn dark small" href="https://apps.apple.com/app/id6815468740" target="_blank" rel="noopener"><span class="zh">下載</span><span class="en" lang="en">Download</span></a>
-    </article>
-    <article class="card" style="--tint:#FFEBDD">
-      <img src="assets/beavernote.webp" alt="" width="72" height="72">
-      <h3><a href="apps.html#beavernote">BeaverNote</a></h3>
-      <p><span class="zh">今天的待辦隔天清空，河狸貼紙會留下。</span><span class="en" lang="en">Today’s list clears tomorrow. The beaver stickers stay.</span></p>
-      <a class="btn dark small" href="https://apps.apple.com/app/id6815211201" target="_blank" rel="noopener"><span class="zh">下載</span><span class="en" lang="en">Download</span></a>
-    </article>
-    <article class="card" style="--tint:#E2F0FD">
-      <img src="assets/beaverkit.webp" alt="" width="72" height="72">
-      <h3><a href="apps.html#beaverkit">BeaverKit</a></h3>
-      <p><span class="zh">人人都能用 AI 做小遊戲和互動作品。</span><span class="en" lang="en">Anyone can make tiny games and toys with AI.</span></p>
-      <a class="btn dark small" href="https://beaverkit.io" target="_blank" rel="noopener"><span class="zh">打開</span><span class="en" lang="en">Open</span></a>
-    </article>
+  <div class="shelf-grid">
+    <a class="shelf-item" href="apps.html#beavernote">
+      <img src="assets/beavernote.webp" alt="" loading="lazy">
+      <span class="shelf-caption"><strong>BeaverNote</strong><small><span class="zh">AI 動畫序列圖實驗 · 已停止開發</span><span class="en" lang="en">AI animation frame experiment · Development ended</span><span class="ja" lang="ja">AIでアニメのコマを作る実験・開発終了</span><span class="ko" lang="ko">AI 애니메이션 프레임 실험 · 개발 종료</span></small></span>
+      <span class="link-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="shelf-item" href="apps.html#beaverkit">
+      <img src="assets/beaverkit.webp" alt="" loading="lazy">
+      <span class="shelf-caption"><strong>BeaverKit</strong><small><span class="zh">用 AI 做小遊戲的遊樂場。</span><span class="en" lang="en">A playground for making games with AI.</span><span class="ja" lang="ja">AIでミニゲームを作る遊び場。</span><span class="ko" lang="ko">AI로 미니 게임을 만드는 놀이터.</span></small></span>
+      <span class="link-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="shelf-item wide" href="apps.html#bearwarrior">
+      <img src="assets/games/bearwarrior.webp" alt="" loading="lazy">
+      <span class="shelf-caption"><strong><span class="zh">雄戰士</span><span class="en" lang="en">Bear Warrior</span><span class="ja" lang="ja">Bear Warrior</span><span class="ko" lang="ko">Bear Warrior</span></strong><small><span class="zh">小熊揮劍闖關的 3D 動作冒險。</span><span class="en" lang="en">A sword-wielding bear on a 3D adventure.</span><span class="ja" lang="ja">剣を手にしたクマの3Dアクション。</span><span class="ko" lang="ko">검을 든 꼬마 곰의 3D 액션 모험.</span></small></span>
+      <span class="link-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="shelf-item wide" href="apps.html#ponpon">
+      <img src="assets/games/ponpon-puppet.webp" alt="" loading="lazy">
+      <span class="shelf-caption"><strong>PonPon Puppet</strong><small><span class="zh">和朋友連線玩的 3D 派對遊戲。</span><span class="en" lang="en">A 3D party game to play with friends online.</span><span class="ja" lang="ja">友だちとオンラインで遊ぶ3Dパーティーゲーム。</span><span class="ko" lang="ko">친구들과 온라인으로 즐기는 3D 파티 게임.</span></small></span>
+      <span class="link-arrow" aria-hidden="true">→</span>
+    </a>
   </div>
-  <div class="play">
-    <div class="play-text">
-      <span class="play-k"><span class="zh">網頁遊戲</span><span class="en" lang="en">Web game</span></span>
-      <h3>The Substation</h3>
-      <p><span class="zh">Game Jam 作品，可以直接在瀏覽器玩。</span><span class="en" lang="en">A game jam entry you can play right in the browser.</span></p>
-    </div>
-    <a class="btn light" href="https://chris58530.github.io/the-substation/the-substation.html" target="_blank" rel="noopener"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0v16l14-8z"/></svg><span class="zh">開始玩</span><span class="en" lang="en">Play</span></a>
-  </div>
-  <p class="after"><a class="more" href="apps.html"><span class="zh">看全部專案 →</span><span class="en" lang="en">See all projects →</span></a></p>
 </section>
 </main>
 <footer class="foot">
-  <div class="say" id="contact">
-    <h2><span class="zh">聯絡我</span><span class="en" lang="en">Contact</span></h2>
-    <p><span class="zh">接案和合作請寄信，其他事私訊 X。</span><span class="en" lang="en">Email me about projects and collabs. For anything else, DM me on X.</span></p>
-    <div class="mail">
-      <a href="mailto:chris58530@gmail.com">chris58530@gmail.com</a>
-      <button type="button" class="copy" data-copy="chris58530@gmail.com"><span class="zh">複製</span><span class="en" lang="en">Copy</span></button>
-    </div>
-    <ul class="social">
-      <li><a href="https://x.com/chris58520" target="_blank" rel="noopener">X</a></li>
-      <li><a href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="https://github.com/chris58530" target="_blank" rel="noopener">GitHub</a></li>
-    </ul>
+  <div class="personal">
+    <section class="bio-text" id="about" aria-labelledby="about-title">
+      <h2 id="about-title"><span class="zh">我是 Chris Su，朋友都叫我小仔。</span><span class="en" lang="en">I’m Chris Su. Friends call me 小仔.</span><span class="ja" lang="ja">Chris Su です。友だちには「小仔」と呼ばれています。</span><span class="ko" lang="ko">저는 Chris Su예요. 친구들은 저를 ‘小仔’라고 불러요.</span></h2>
+      <p><span class="zh">我住在台灣，平常做遊戲與前端開發，空閒時喜歡自己做點有趣的 App、小遊戲和 AI 工具。這裡像我的線上小客廳，用來收放最近的作品，也順便記錄生活。</span><span class="en" lang="en">I live in Taiwan and make games and websites. In my spare time I like to tinker with apps, little games and AI tools. This site is my living room on the web, where I keep my latest projects and a few notes from everyday life.</span><span class="ja" lang="ja">台湾でゲームやウェブのフロントエンドを作っています。空いた時間は、アプリやミニゲーム、AI ツールを作って遊んでいます。ここはネットの片隅にある僕の居間。最近の作品と、日々のことを置いています。</span><span class="ko" lang="ko">대만에 살면서 게임과 웹 프런트엔드를 만들어요. 시간이 나면 재미있는 앱이나 미니 게임, AI 도구를 만들어 봐요. 여기는 제 작은 온라인 거실이에요. 최근 만든 것들을 모아 두고 일상도 틈틈이 기록해요.</span></p>
+      <p><span class="zh">App 多半是我自己做的，遊戲則常跟幾個夥伴一起做。你在 App Store 看到的 Su HaoWei 也是我。</span><span class="en" lang="en">I usually make apps on my own and games with a few friends. You’ll find my apps under Su HaoWei on the App Store.</span><span class="ja" lang="ja">アプリはたいてい一人で、ゲームは仲間と作ることが多いです。App Store では Su HaoWei という名前で出しています。</span><span class="ko" lang="ko">앱은 주로 혼자 만들고 게임은 동료 몇 명과 함께 만들곤 해요. App Store에서 보이는 Su HaoWei도 저예요.</span></p>
+    </section>
+    <section class="say" id="contact" aria-labelledby="work">
+      <h2 id="work"><span class="zh">找我聊聊</span><span class="en" lang="en">Say hello</span><span class="ja" lang="ja">気軽にひとこと</span><span class="ko" lang="ko">얘기 나눠요</span></h2>
+      <p><span class="zh">平常主要在 <a href="https://x.com/chris58520">X</a> 出沒，發些開發進度、半成品實驗和生活日常。對獨立產品、AI 或遊戲開發有興趣的話，歡迎寄封 <a href="mailto:chris58530@gmail.com">Email</a> 或直接來那邊打聲招呼。</span><span class="en" lang="en">I’m usually on <a href="https://x.com/chris58520">X</a>, sharing what I’m making, half-finished experiments and bits of everyday life. If you’re into indie apps, AI or making games, say hi there or send me an <a href="mailto:chris58530@gmail.com">email</a>.</span><span class="ja" lang="ja">普段は <a href="https://x.com/chris58520">X</a> にいます。作りかけのものや実験、日々のことをぽつぽつ投稿しています。個人開発や AI、ゲーム作りの話が好きな方は、<a href="mailto:chris58530@gmail.com">メール</a>でも X でも気軽に声をかけてください。</span><span class="ko" lang="ko">주로 <a href="https://x.com/chris58520">X</a>에서 개발 이야기나 아직 만드는 중인 실험, 소소한 일상을 나눠요. 인디 제품이나 AI, 게임 개발에 관심이 있다면 <a href="mailto:chris58530@gmail.com">이메일</a>이나 X로 편하게 인사해 주세요.</span></p>
+      <ul class="social">
+        <li><a href="https://www.instagram.com/chris58510/"><span class="zh">我的 Instagram</span><span class="en" lang="en">My Instagram</span><span class="ja" lang="ja">個人のInstagram</span><span class="ko" lang="ko">개인 Instagram</span> · @chris58510</a></li>
+        <li><a href="https://github.com/chris58530">GitHub</a></li>
+        <li><button type="button" class="copy" data-copy="chris58530@gmail.com"><span class="zh">複製 Email</span><span class="en" lang="en">Copy email</span><span class="ja" lang="ja">メールアドレスをコピー</span><span class="ko" lang="ko">이메일 주소 복사</span></button></li>
+      </ul>
+    </section>
   </div>
   <div class="legal">
-    <span><span class="zh">© 2026 Chris Su，台灣製作</span><span class="en" lang="en">© 2026 Chris Su, made in Taiwan</span></span>
-    <nav aria-label="App support">
-      <span><span class="zh">App 支援與隱私權：</span><span class="en" lang="en">App support &amp; privacy:</span></span>
-      <a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">FameSim</span></a>
+    <span><span class="zh">© 2026 Chris Su，台灣製作</span><span class="en" lang="en">© 2026 Chris Su, made in Taiwan</span><span class="ja" lang="ja">© 2026 Chris Su　台湾にて制作</span><span class="ko" lang="ko">© 2026 Chris Su · 대만에서 만들었어요</span></span>
+    <nav aria-label="App 支援與隱私權">
+      <span><span class="zh">App 支援與隱私權：</span><span class="en" lang="en">App support &amp; privacy:</span><span class="ja" lang="ja">アプリのサポートとプライバシー：</span><span class="ko" lang="ko">앱 지원 및 개인정보 보호:</span></span>
+      <a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">SaiDay</span><span class="ja" lang="ja">SaiDay</span><span class="ko" lang="ko">SaiDay</span></a>
       <a href="apps.html#beavernote">BeaverNote</a>
       <a href="apps.html#beaverkit">BeaverKit</a>
     </nav>
   </div>
 </footer>
-<script src="assets/site.js?v=6"></script>
 </body>
 </html>

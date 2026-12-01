@@ -12,67 +12,79 @@
 <meta property="og:image" content="https://chris58530.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@chris58520">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#FBF9F4">
+<script src="assets/site.js?v=7"></script>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=6">
-<script>try{var l=localStorage.getItem('lang');if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.documentElement.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant':'en';}catch(e){document.documentElement.dataset.lang='zh';}</script>
+<link rel="stylesheet" href="assets/site.css?v=7">
 </head>
 <body>
-<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en" lang="en">Skip to content</span></a>
+<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en" lang="en">Skip to content</span><span class="ja" lang="ja">本文へ移動</span><span class="ko" lang="ko">본문으로 건너뛰기</span></a>
 <header class="bar">
   <div class="bar-in">
     <a class="me" href="index.html">Chris Su</a>
-    <nav class="pages" aria-label="Pages">
-      <a href="index.html"><span class="zh">首頁</span><span class="en" lang="en">Home</span></a>
-      <a href="daily.html" aria-current="page"><span class="zh">日常</span><span class="en" lang="en">Daily</span></a>
-      <a href="apps.html"><span class="zh">專案</span><span class="en" lang="en">Projects</span></a>
-      <a href="about.html"><span class="zh">關於</span><span class="en" lang="en">About</span></a>
+    <nav class="pages" aria-label="主要導覽">
+      <a href="index.html"><span class="zh">首頁</span><span class="en" lang="en">Home</span><span class="ja" lang="ja">ホーム</span><span class="ko" lang="ko">홈</span></a>
+      <a href="apps.html"><span class="zh">作品</span><span class="en" lang="en">Work</span><span class="ja" lang="ja">作品</span><span class="ko" lang="ko">작품</span></a>
+      <a href="daily.html" aria-current="page"><span class="zh">日常</span><span class="en" lang="en">Daily</span><span class="ja" lang="ja">日々のこと</span><span class="ko" lang="ko">일상</span></a>
     </nav>
-    <button class="lang" type="button" id="lang"><span class="zh">EN</span><span class="en" lang="en">中文</span></button>
+    <div class="preferences">
+      <select id="lang" aria-label="顯示語言">
+        <option value="zh" lang="zh-Hant">繁體中文</option>
+        <option value="en" lang="en">English</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="ko" lang="ko">한국어</option>
+      </select>
+      <button class="theme-switch" id="theme" type="button" aria-label="深色模式" aria-pressed="false">
+        <span class="sky" aria-hidden="true"><span class="orb"></span></span>
+      </button>
+    </div>
   </div>
 </header>
 <main id="main">
 <header class="page-head">
-  <h1><span class="zh">日常</span><span class="en" lang="en">Daily</span></h1>
-  <p><span class="zh">我最近在做的事。</span><span class="en" lang="en">What I’m working on lately.</span></p>
+  <h1><span class="zh">日常</span><span class="en" lang="en">Daily</span><span class="ja" lang="ja">日々のこと</span><span class="ko" lang="ko">일상</span></h1>
+  <p><span class="zh">這裡記著我最近在做的事。零碎的開發進度和生活日常，我也會放在 <a href="https://x.com/chris58520">X</a>。</span><span class="en" lang="en">A few notes on what I’ve been making lately. I also share work in progress and everyday moments on <a href="https://x.com/chris58520">X</a>.</span><span class="ja" lang="ja">最近作っているものの記録です。開発の途中経過や日々のちょっとしたことは <a href="https://x.com/chris58520">X</a> にも書いています。</span><span class="ko" lang="ko">요즘 만들고 있는 것들을 기록해요. 소소한 개발 이야기와 일상은 <a href="https://x.com/chris58520">X</a>에도 올려요.</span></p>
 </header>
-<section class="daily-feed">
+<section class="daily-feed" aria-labelledby="notes-h">
+    <h2 id="notes-h" class="section-title"><span class="zh">開發手記</span><span class="en" lang="en">Dev notes</span><span class="ja" lang="ja">開発メモ</span><span class="ko" lang="ko">개발 노트</span></h2>
     <div class="now">
-      <span class="now-k"><span class="zh">現在</span><span class="en" lang="en">Now</span><span id="now-date"></span></span>
-      <span id="now-text"><span class="zh">在做 App</span><span class="en" lang="en">Building apps</span></span>
+      <img class="note-sticker" src="assets/mascots/paopao-diary.png" alt="" width="560" height="560" hidden>
+      <span class="now-k"><span class="zh">現在</span><span class="en" lang="en">Now</span><span class="ja" lang="ja">いま</span><span class="ko" lang="ko">지금</span><span id="now-date"></span></span>
+      <span id="now-text"><span class="zh">在做 App</span><span class="en" lang="en">Building apps</span><span class="ja" lang="ja">アプリを制作中</span><span class="ko" lang="ko">앱 만드는 중</span></span>
     </div>
-    <ul class="log" id="log"><li class="log-empty"><p><span class="zh">現在讀不到動態，可以先到 <a href="https://x.com/chris58520" target="_blank" rel="noopener">X</a> 看。</span><span class="en" lang="en">Updates can’t be loaded right now. See <a href="https://x.com/chris58520" target="_blank" rel="noopener">X</a> instead.</span></p></li></ul>
-    <p class="after"><a class="more" href="https://x.com/chris58520" target="_blank" rel="noopener"><span class="zh">更多在 X →</span><span class="en" lang="en">More on X →</span></a></p>
+    <ul class="log" id="log"><li class="log-empty"><p><span class="zh">現在讀不到動態，可以先到 <a href="https://x.com/chris58520">X</a> 看。</span><span class="en" lang="en">Updates can’t be loaded right now. See <a href="https://x.com/chris58520">X</a> instead.</span><span class="ja" lang="ja">いまは更新を読み込めません。<a href="https://x.com/chris58520">X</a> にも近況を書いています。</span><span class="ko" lang="ko">지금은 소식을 불러올 수 없어요. <a href="https://x.com/chris58520">X</a>에서도 근황을 볼 수 있어요.</span></p></li></ul>
+</section>
+<section class="journal-ig" id="instagram" aria-labelledby="ig-h">
+  <div class="section-line">
+    <h2 id="ig-h" class="section-title"><span class="zh">泡泡的 Instagram</span><span class="en" lang="en">Paopao’s Instagram</span><span class="ja" lang="ja">パオパオのInstagram</span><span class="ko" lang="ko">파오파오의 Instagram</span></h2>
+    <a class="more" href="https://www.instagram.com/paopao.sai/">@paopao.sai <span aria-hidden="true">↗</span></a>
+  </div>
+  <ul class="ig-list" id="ig-posts">
+    <li><a class="ig-entry" href="https://www.instagram.com/reel/Df4XkgPI7rB/">
+      <img src="assets/shots/saiday-best-post.jpg" alt="穿睡衣的女生抱著星星獎盃" data-alt-en="A woman in pajamas holding a star-shaped trophy" data-alt-ja="パジャマ姿で星のトロフィーを抱える女性" data-alt-ko="잠옷 차림으로 별 모양 트로피를 안은 여성" width="800" height="1000" loading="lazy">
+      <span class="ig-caption"><time datetime="2026-11-18">2026.11.18</time><strong><span class="zh">年度最佳貼文</span><span class="en" lang="en">Post of the Year</span><span class="ja" lang="ja">今年のベスト投稿</span><span class="ko" lang="ko">올해 최고의 게시물</span></strong><span><span class="zh">在 Instagram 看</span><span class="en" lang="en">View on Instagram</span><span class="ja" lang="ja">Instagramで見る</span><span class="ko" lang="ko">Instagram에서 보기</span> ↗</span></span>
+    </a></li>
+  </ul>
 </section>
 </main>
 <footer class="foot">
-  <div class="say" id="contact">
-    <h2><span class="zh">聯絡我</span><span class="en" lang="en">Contact</span></h2>
-    <p><span class="zh">接案和合作請寄信，其他事私訊 X。</span><span class="en" lang="en">Email me about projects and collabs. For anything else, DM me on X.</span></p>
-    <div class="mail">
-      <a href="mailto:chris58530@gmail.com">chris58530@gmail.com</a>
-      <button type="button" class="copy" data-copy="chris58530@gmail.com"><span class="zh">複製</span><span class="en" lang="en">Copy</span></button>
-    </div>
-    <ul class="social">
-      <li><a href="https://x.com/chris58520" target="_blank" rel="noopener">X</a></li>
-      <li><a href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="https://github.com/chris58530" target="_blank" rel="noopener">GitHub</a></li>
-    </ul>
+  <div class="foot-contact" id="contact">
+    <a href="index.html#contact"><span class="zh">找我聊聊</span><span class="en" lang="en">Say hello</span><span class="ja" lang="ja">気軽にひとこと</span><span class="ko" lang="ko">얘기 나눠요</span></a>
+    <a href="https://x.com/chris58520">X</a> <a href="mailto:chris58530@gmail.com">Email</a>
   </div>
   <div class="legal">
-    <span><span class="zh">© 2026 Chris Su，台灣製作</span><span class="en" lang="en">© 2026 Chris Su, made in Taiwan</span></span>
-    <nav aria-label="App support">
-      <span><span class="zh">App 支援與隱私權：</span><span class="en" lang="en">App support &amp; privacy:</span></span>
-      <a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">FameSim</span></a>
+    <span><span class="zh">© 2026 Chris Su，台灣製作</span><span class="en" lang="en">© 2026 Chris Su, made in Taiwan</span><span class="ja" lang="ja">© 2026 Chris Su　台湾にて制作</span><span class="ko" lang="ko">© 2026 Chris Su · 대만에서 만들었어요</span></span>
+    <nav aria-label="App 支援與隱私權">
+      <span><span class="zh">App 支援與隱私權：</span><span class="en" lang="en">App support &amp; privacy:</span><span class="ja" lang="ja">アプリのサポートとプライバシー：</span><span class="ko" lang="ko">앱 지원 및 개인정보 보호:</span></span>
+      <a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">SaiDay</span><span class="ja" lang="ja">SaiDay</span><span class="ko" lang="ko">SaiDay</span></a>
       <a href="apps.html#beavernote">BeaverNote</a>
       <a href="apps.html#beaverkit">BeaverKit</a>
     </nav>
   </div>
 </footer>
-<script src="assets/site.js?v=6"></script>
 </body>
 </html>

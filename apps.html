@@ -3,116 +3,145 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>專案 · ChrisSu</title>
-<meta name="description" content="Projects by Chris Su (小仔): 曬日子 FameSim, BeaverNote, BeaverKit, games and open-source tools.">
+<title>作品 · ChrisSu</title>
+<meta name="description" content="Projects by Chris Su (小仔): 曬日子 SaiDay, BeaverNote, BeaverKit, Bear Warrior and PonPon Puppet.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chris58530.github.io/apps.html">
-<meta property="og:title" content="專案 · ChrisSu">
-<meta property="og:description" content="Projects by Chris Su (小仔): 曬日子 FameSim, BeaverNote, BeaverKit, games and open-source tools.">
+<meta property="og:title" content="作品 · ChrisSu">
+<meta property="og:description" content="Projects by Chris Su (小仔): 曬日子 SaiDay, BeaverNote, BeaverKit, Bear Warrior and PonPon Puppet.">
 <meta property="og:image" content="https://chris58530.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@chris58520">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#FBF9F4">
+<script src="assets/site.js?v=7"></script>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=6">
-<script>try{var l=localStorage.getItem('lang');if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.documentElement.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant':'en';}catch(e){document.documentElement.dataset.lang='zh';}</script>
+<link rel="stylesheet" href="assets/site.css?v=7">
 </head>
 <body>
-<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en" lang="en">Skip to content</span></a>
+<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en" lang="en">Skip to content</span><span class="ja" lang="ja">本文へ移動</span><span class="ko" lang="ko">본문으로 건너뛰기</span></a>
 <header class="bar">
   <div class="bar-in">
     <a class="me" href="index.html">Chris Su</a>
-    <nav class="pages" aria-label="Pages">
-      <a href="index.html"><span class="zh">首頁</span><span class="en" lang="en">Home</span></a>
-      <a href="daily.html"><span class="zh">日常</span><span class="en" lang="en">Daily</span></a>
-      <a href="apps.html" aria-current="page"><span class="zh">專案</span><span class="en" lang="en">Projects</span></a>
-      <a href="about.html"><span class="zh">關於</span><span class="en" lang="en">About</span></a>
+    <nav class="pages" aria-label="主要導覽">
+      <a href="index.html"><span class="zh">首頁</span><span class="en" lang="en">Home</span><span class="ja" lang="ja">ホーム</span><span class="ko" lang="ko">홈</span></a>
+      <a href="apps.html" aria-current="page"><span class="zh">作品</span><span class="en" lang="en">Work</span><span class="ja" lang="ja">作品</span><span class="ko" lang="ko">작품</span></a>
+      <a href="daily.html"><span class="zh">日常</span><span class="en" lang="en">Daily</span><span class="ja" lang="ja">日々のこと</span><span class="ko" lang="ko">일상</span></a>
     </nav>
-    <button class="lang" type="button" id="lang"><span class="zh">EN</span><span class="en" lang="en">中文</span></button>
+    <div class="preferences">
+      <select id="lang" aria-label="顯示語言">
+        <option value="zh" lang="zh-Hant">繁體中文</option>
+        <option value="en" lang="en">English</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="ko" lang="ko">한국어</option>
+      </select>
+      <button class="theme-switch" id="theme" type="button" aria-label="深色模式" aria-pressed="false">
+        <span class="sky" aria-hidden="true"><span class="orb"></span></span>
+      </button>
+    </div>
   </div>
 </header>
 <main id="main">
 <header class="page-head">
-  <h1><span class="zh">專案</span><span class="en" lang="en">Projects</span></h1>
-  <p><span class="zh">已經上線的作品。</span><span class="en" lang="en">Things that are live.</span> <a href="https://apps.apple.com/developer/su-haowei/id6789432652" target="_blank" rel="noopener"><span class="zh">App Store 上的開發者頁面</span><span class="en" lang="en">My App Store developer page</span></a></p>
+  <h1><span class="zh">作品</span><span class="en" lang="en">Work</span><span class="ja" lang="ja">作品</span><span class="ko" lang="ko">작품</span></h1>
+  <p><span class="zh">自己做的 App，和夥伴一起做的遊戲。</span><span class="en" lang="en">Apps I’ve made and games I’ve built with friends.</span><span class="ja" lang="ja">自分で作ったアプリと、仲間と作ったゲーム。</span><span class="ko" lang="ko">혼자 만든 앱과 동료들과 함께 만든 게임이에요.</span></p>
 </header>
+<section id="app-work" class="catalog-section" aria-labelledby="apps-h">
+  <div class="section-line"><h2 id="apps-h" class="section-title"><span class="zh">App 與網站</span><span class="en" lang="en">Apps &amp; websites</span><span class="ja" lang="ja">アプリとウェブ</span><span class="ko" lang="ko">앱과 웹</span></h2><a class="more" href="https://apps.apple.com/developer/su-haowei/id6789432652">App Store ↗</a></div>
 <div class="apps">
-  <article class="app" id="famesim" style="--c:#E23B8F">
+  <article class="app" id="famesim">
     <div class="app-text">
       <img class="app-icon" src="assets/famesim.webp" alt="" width="84" height="84">
-      <h2><span class="zh">曬日子</span><span class="en" lang="en">FameSim</span></h2>
-      <p class="line"><span class="zh">放心曬，這裡沒有真人。</span><span class="en" lang="en">Post freely. No real people here.</span></p>
-      <p><span class="zh">外表像 IG、核心是日記。來按讚留言的全是虛擬角色，沒有社交壓力，日記也只存在你的手機。</span><span class="en" lang="en">It looks like a social feed, but it’s a diary. Every like and comment comes from virtual characters, so there’s no social pressure, and your entries stay on your phone.</span></p>
-      <ul class="facts"><li><span class="zh">iPhone</span><span class="en" lang="en">iPhone</span></li><li><span class="zh">175 個國家地區</span><span class="en" lang="en">175 countries and regions</span></li><li><span class="zh">日記只存手機</span><span class="en" lang="en">Stays on your phone</span></li></ul>
-      <a class="btn dark" href="https://apps.apple.com/app/id6815468740" target="_blank" rel="noopener"><span class="zh">到 App Store 下載</span><span class="en" lang="en">Get it on the App Store</span></a>
+      <h3><span class="zh">曬日子</span><span class="en" lang="en">SaiDay</span><span class="ja" lang="ja">SaiDay</span><span class="ko" lang="ko">SaiDay</span></h3>
+      <p class="line"><span class="zh">貼一篇日記，角色就來留言。</span><span class="en" lang="en">Write a diary entry and the characters reply.</span><span class="ja" lang="ja">日記を書くと、キャラクターがコメントをくれます。</span><span class="ko" lang="ko">일기를 쓰면 캐릭터들이 댓글을 남겨요.</span></p>
+      <p><span class="zh">我想把寫日記做得像發文一樣輕鬆。可以貼文字、照片或語音，日記留在自己的手機裡。</span><span class="en" lang="en">I wanted writing a diary to feel as easy as posting. Entries can hold text, photos and voice notes, and stay on your phone.</span><span class="ja" lang="ja">投稿するように、気軽に日記を書けたらと思って作りました。文章や写真、音声を残せて、日記は自分のスマホに保存されます。</span><span class="ko" lang="ko">게시물을 올리듯 가볍게 일기를 쓸 수 있으면 좋겠다고 생각했어요. 글과 사진, 음성을 담을 수 있고 일기는 내 휴대폰에 저장돼요.</span></p>
+      <ul class="facts"><li><span class="zh">iPhone</span><span class="en" lang="en">iPhone</span><span class="ja" lang="ja">iPhone</span><span class="ko" lang="ko">iPhone</span></li><li><span class="zh">日記只存手機</span><span class="en" lang="en">Stays on your phone</span><span class="ja" lang="ja">日記は端末内に保存</span><span class="ko" lang="ko">일기는 내 기기에만 저장</span></li></ul>
+      <div class="text-links"><a href="https://saidayapp.web.app/" data-site-en="https://saidayapp.web.app/en/"><span class="zh">曬日子官網</span><span class="en" lang="en">SaiDay website</span><span class="ja" lang="ja">公式サイト</span><span class="ko" lang="ko">공식 사이트</span> ↗</a> <a href="https://apps.apple.com/app/id6815468740">App Store ↗</a> <a href="https://www.instagram.com/paopao.sai/">IG · @paopao.sai</a></div>
     </div>
-    <figure class="shot"><img src="assets/shots/fs-feed.webp" alt="曬日子的動態牆畫面" loading="lazy"></figure>
+    <details class="app-screen">
+      <summary><span class="zh">看介面畫面</span><span class="en" lang="en">View screenshots</span><span class="ja" lang="ja">画面を見る</span><span class="ko" lang="ko">화면 보기</span></summary>
+      <figure class="shot"><img src="assets/shots/saiday-feed-zh.webp" data-src-en="assets/shots/saiday-feed-en.webp" alt="曬日子裡的一篇咖啡日記和角色留言" data-alt-en="A coffee diary entry and character comments in SaiDay" data-alt-ja="SaiDayのコーヒー日記とキャラクターのコメント" data-alt-ko="SaiDay에 올린 커피 일기와 캐릭터 댓글" loading="lazy"></figure>
+    </details>
   </article>
-  <article class="app" id="beavernote" style="--c:#FF7A2F">
+  <article class="app" id="beavernote">
     <div class="app-text">
       <img class="app-icon" src="assets/beavernote.webp" alt="" width="84" height="84">
-      <h2>BeaverNote</h2>
-      <p class="line"><span class="zh">今天的待辦隔天清空，河狸貼紙會留下。</span><span class="en" lang="en">Today’s list clears tomorrow. The beaver stickers stay.</span></p>
-      <p><span class="zh">只放今天的待辦，不會延到明天，也不會堆成逾期清單。過完一天收下一張河狸貼紙，共 104 張，重複的還能當面送朋友。</span><span class="en" lang="en">A to-do list for today only. Nothing rolls over and nothing piles up as overdue. Finish your day and collect a beaver sticker, out of 104, and trade duplicates with friends in person.</span></p>
-      <ul class="facts"><li><span class="zh">iPhone</span><span class="en" lang="en">iPhone</span></li><li><span class="zh">五種語言</span><span class="en" lang="en">5 languages</span></li><li><span class="zh">一次買斷</span><span class="en" lang="en">One-time purchase</span></li></ul>
-      <a class="btn dark" href="https://apps.apple.com/app/id6815211201" target="_blank" rel="noopener"><span class="zh">到 App Store 下載</span><span class="en" lang="en">Get it on the App Store</span></a>
+      <div class="project-title"><h3>BeaverNote</h3><span class="project-state"><span class="zh">已停止開發</span><span class="en" lang="en">Development ended</span><span class="ja" lang="ja">開発終了</span><span class="ko" lang="ko">개발 종료</span></span></div>
+      <p class="line"><span class="zh">今天的待辦隔天清空，河狸貼紙會留下。</span><span class="en" lang="en">Today’s list clears tomorrow. The beaver stickers stay.</span><span class="ja" lang="ja">やることリストは一日でリセット。ビーバーのシールは残ります。</span><span class="ko" lang="ko">할 일은 하루가 지나면 지워지고 비버 스티커는 남아요.</span></p>
+      <p><span class="zh">當初做 BeaverNote，是想試試用 AI 製作動畫序列圖。App 只記今天的待辦，隔天就清空。過完一天可以收一張河狸貼紙，共 104 張，重複的還能當面送朋友。</span><span class="en" lang="en">I started BeaverNote to experiment with making animation frames using AI. The app keeps just today’s tasks and clears the list the next day. Finish a day to collect one of 104 beaver stickers. You can give duplicates to friends in person.</span><span class="ja" lang="ja">BeaverNote は、AI でアニメーションのコマを作ってみたくて始めたアプリです。リストに残るのは今日の予定だけで、翌日にはリセットされます。一日を終えると全104種類のビーバーのシールのうち1枚がもらえます。かぶったら、会ったときに友だちに渡せます。</span><span class="ko" lang="ko">BeaverNote는 AI로 애니메이션에 쓸 연속 이미지를 만들어 보고 싶어서 시작한 앱이에요. 할 일은 오늘 것만 기록하고 다음 날엔 비워요. 하루가 끝나면 104종의 비버 스티커 중 한 장을 모을 수 있고, 겹치는 스티커는 친구를 만났을 때 선물할 수 있어요.</span></p>
+      <ul class="facts"><li><span class="zh">iPhone</span><span class="en" lang="en">iPhone</span><span class="ja" lang="ja">iPhone</span><span class="ko" lang="ko">iPhone</span></li><li><span class="zh">五種語言</span><span class="en" lang="en">5 languages</span><span class="ja" lang="ja">5言語対応</span><span class="ko" lang="ko">5개 언어 지원</span></li></ul>
+      <div class="text-links"><a href="https://apps.apple.com/app/id6815211201">App Store ↗</a></div>
     </div>
-    <figure class="shot"><img src="assets/shots/bn-today-zh.webp" alt="BeaverNote 的今天畫面" loading="lazy"></figure>
+    <details class="app-screen">
+      <summary><span class="zh">看介面畫面</span><span class="en" lang="en">View screenshots</span><span class="ja" lang="ja">画面を見る</span><span class="ko" lang="ko">화면 보기</span></summary>
+      <figure class="shot"><img src="assets/shots/bn-today-zh.webp" data-src-en="assets/shots/bn-today.webp" alt="BeaverNote 的今天畫面" data-alt-en="Today’s list in BeaverNote" data-alt-ja="BeaverNote の今日のリスト" data-alt-ko="BeaverNote의 오늘 할 일 화면" loading="lazy"></figure>
+    </details>
   </article>
-  <article class="app" id="beaverkit" style="--c:#3FA2E6">
+  <article class="app" id="beaverkit">
     <div class="app-text">
       <img class="app-icon" src="assets/beaverkit.webp" alt="" width="84" height="84">
-      <h2>BeaverKit</h2>
-      <p class="line"><span class="zh">人人都能用 AI 做小遊戲和互動作品。</span><span class="en" lang="en">Anyone can make tiny games and toys with AI.</span></p>
-      <p><span class="zh">互動網頁作品的遊樂場。說出點子讓 AI 做出來，然後發布、收藏，也能 Remix 其他創作者的作品，不用會寫程式。</span><span class="en" lang="en">A playground for interactive web toys. Describe an idea, let AI build it, then publish it, collect others’ work and remix it. No coding needed.</span></p>
-      <ul class="facts"><li><span class="zh">網頁版</span><span class="en" lang="en">Web</span></li><li><span class="zh">免費測試中</span><span class="en" lang="en">Free beta</span></li><li><span class="zh">Remix</span><span class="en" lang="en">Remix</span></li></ul>
-      <a class="btn dark" href="https://beaverkit.io" target="_blank" rel="noopener"><span class="zh">打開 beaverkit.io</span><span class="en" lang="en">Open beaverkit.io</span></a>
+      <h3>BeaverKit</h3>
+      <p class="line"><span class="zh">把一個點子做成可以玩的網頁。</span><span class="en" lang="en">Turn an idea into something you can play in a browser.</span><span class="ja" lang="ja">アイデアを、ブラウザで遊べる形に。</span><span class="ko" lang="ko">아이디어를 브라우저에서 즐길 수 있는 놀이로 만들어요.</span></p>
+      <p><span class="zh">用幾句話跟 AI 描述玩法，就能做出小遊戲。也可以打開別人的作品，改成自己想玩的樣子。</span><span class="en" lang="en">Describe a game to the AI in a few sentences to make a first version. You can also open someone else’s game and try a different set of rules.</span><span class="ja" lang="ja">遊び方を短い言葉で AI に伝えて、ミニゲームを作れます。ほかの人の作品を開いて、自分が遊んでみたい形に変えることもできます。</span><span class="ko" lang="ko">AI에게 몇 마디로 규칙을 설명하면 작은 게임을 만들 수 있어요. 다른 사람의 작품을 열어 내가 해 보고 싶은 방식으로 바꿀 수도 있어요.</span></p>
+      <ul class="facts"><li><span class="zh">網頁版</span><span class="en" lang="en">Web</span><span class="ja" lang="ja">ウェブ版</span><span class="ko" lang="ko">웹</span></li><li><span class="zh">Remix</span><span class="en" lang="en">Remix</span><span class="ja" lang="ja">リミックス</span><span class="ko" lang="ko">리믹스</span></li></ul>
+      <div class="text-links"><a href="https://beaverkit.io">beaverkit.io ↗</a></div>
     </div>
-    <figure class="shot wide"><img src="assets/shots/bk-home.webp" alt="BeaverKit 首頁" loading="lazy"></figure>
+    <details class="app-screen">
+      <summary><span class="zh">看介面畫面</span><span class="en" lang="en">View screenshots</span><span class="ja" lang="ja">画面を見る</span><span class="ko" lang="ko">화면 보기</span></summary>
+      <figure class="shot wide"><img src="assets/shots/bk-home.webp" alt="BeaverKit 首頁" data-alt-en="The BeaverKit homepage" data-alt-ja="BeaverKit のホーム画面" data-alt-ko="BeaverKit 홈 화면" loading="lazy"></figure>
+    </details>
   </article>
 </div>
-<a class="rowlink" href="games.html" id="games">
-  <img src="assets/games/bearwarrior.webp" alt="" width="1200" height="675" loading="lazy">
-  <div><b><span class="zh">遊戲</span><span class="en" lang="en">Games</span></b><span><span class="zh">跟小團隊一起用 Unity 做的遊戲，還有可以在瀏覽器玩的作品。</span><span class="en" lang="en">Unity games made with small teams, plus ones you can play in the browser.</span></span></div>
-  <span><span class="zh">看遊戲 →</span><span class="en" lang="en">See games →</span></span>
-</a>
-<section class="sub" aria-labelledby="oss-h" id="oss">
-  <h2 id="oss-h"><span class="zh">開源工具</span><span class="en" lang="en">Open source</span></h2>
-  <ul class="list">
-    <li><h3><a href="https://github.com/chris58530/gamedev-skills" target="_blank" rel="noopener">gamedev-skills</a></h3><p><span class="zh">讓 AI 做出來的遊戲更有手感的 skill，包含手感、音效、2D／3D 美術和手機適配等 8 個模組。</span><span class="en" lang="en">Skills that make AI-built games feel good: game feel, audio, 2D/3D art, mobile and more, in 8 modules.</span></p></li>
-    <li><h3><a href="https://github.com/chris58530/fix-my-life" target="_blank" rel="noopener">fix-my-life</a></h3><p><span class="zh">很有耐心的 AI 人生除錯夥伴，一次只走一小步。</span><span class="en" lang="en">A patient AI companion for debugging life, one small step at a time.</span></p></li>
-    <li><h3><a href="https://github.com/chris58530/codex-reset-credits" target="_blank" rel="noopener">codex-reset-credits</a></h3><p><span class="zh">安全查詢 Codex 額度重置的 skill，不會印出任何 token。</span><span class="en" lang="en">Checks Codex rate-limit reset credits safely, without printing any token.</span></p></li>
-  </ul>
+</section>
+<section id="games" class="catalog-section" aria-labelledby="games-h">
+  <h2 id="games-h" class="section-title"><span class="zh">遊戲</span><span class="en" lang="en">Games</span><span class="ja" lang="ja">ゲーム</span><span class="ko" lang="ko">게임</span></h2>
+  <div class="game-gallery">
+    <article class="feature" id="bearwarrior">
+      <img src="assets/games/bearwarrior.webp" alt="Bear Warrior 遊戲畫面" data-alt-en="Bear Warrior gameplay" data-alt-ja="Bear Warrior のプレイ画面" data-alt-ko="Bear Warrior 플레이 화면" width="1200" height="675" loading="lazy">
+      <div class="feature-text">
+        <h3><span class="zh">雄戰士</span><span class="en" lang="en">Bear Warrior</span><span class="ja" lang="ja">Bear Warrior</span><span class="ko" lang="ko">Bear Warrior</span></h3>
+        <p><span class="zh">揮劍小熊的 3D 動作冒險，還有大型 Boss 戰。這是我們規模最大的團隊作品。</span><span class="en" lang="en">A 3D action adventure starring a sword-swinging bear, with big boss fights. Our largest team project.</span><span class="ja" lang="ja">剣を振るうクマが大きなボスに挑む、3D アクションアドベンチャー。チームで手がけた中でいちばん大きな作品です。</span><span class="ko" lang="ko">검을 휘두르는 꼬마 곰이 거대한 보스와 맞서는 3D 액션 어드벤처예요. 팀으로 만든 작품 중 규모가 가장 커요.</span></p>
+        <ul class="facts"><li>Unity</li><li>3D</li><li><span class="zh">5 人團隊</span><span class="en" lang="en">Team of 5</span><span class="ja" lang="ja">5人チーム</span><span class="ko" lang="ko">5인 팀</span></li><li>2023–2024</li></ul>
+      </div>
+    </article>
+    <article class="feature" id="ponpon">
+      <img src="assets/games/ponpon-puppet.webp" alt="PonPon Puppet 開場封面，三個玩偶在車站前跳起來" data-alt-en="PonPon Puppet title art with three puppets at the station" data-alt-ja="駅で跳びはねる3体の人形を描いたPonPon Puppetのタイトルアート" data-alt-ko="역 앞에서 뛰어오르는 인형 셋이 그려진 PonPon Puppet 타이틀 이미지" width="1100" height="619" loading="lazy">
+      <div class="feature-text">
+        <h3>PonPon Puppet</h3>
+        <p><span class="zh">我們六個人用 Unity 做的線上派對遊戲。玩家在房間裡集合，一起進入 3D 遊戲場景。</span><span class="en" lang="en">Six of us made this online party game in Unity. Players meet in a lobby before heading into the 3D stages together.</span><span class="ja" lang="ja">6人チームで作ったUnityのオンラインパーティーゲーム。ロビーに集まって、一緒に3Dのステージに入ります。</span><span class="ko" lang="ko">여섯 명이 Unity로 만든 온라인 파티 게임이에요. 로비에 모였다가 함께 3D 스테이지로 들어가요.</span></p>
+        <ul class="facts"><li>Unity</li><li>Photon</li><li><span class="zh">6 人團隊</span><span class="en" lang="en">Team of 6</span><span class="ja" lang="ja">6人チーム</span><span class="ko" lang="ko">6인 팀</span></li><li>2023</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+<section id="experiments" class="lab" aria-labelledby="lab-h">
+  <h2 id="lab-h" class="section-title"><span class="zh">小實驗</span><span class="en" lang="en">Experiments</span><span class="ja" lang="ja">小さな実験</span><span class="ko" lang="ko">작은 실험</span></h2>
+  <article class="lab-entry">
+    <img src="assets/games/boar-metro.webp" alt="恆春西門老街站的山豬捷運月台設計" data-alt-en="Station design for the boar railway in Hengchun" data-alt-ja="恒春のイノシシ鉄道の駅デザイン" data-alt-ko="헝춘 멧돼지 지하철 승강장 디자인" loading="lazy">
+    <div><h3><span class="zh">山豬捷運｜恆春半島</span><span class="en" lang="en">Boar Metro · Hengchun</span><span class="ja" lang="ja">イノシシ鉄道・恒春半島</span><span class="ko" lang="ko">멧돼지 지하철 · 헝춘반도</span></h3>
+      <p><span class="zh">如果恆春的捷運是一列山豬呢？這個網頁原型讓山豬沿著高架進站，載客、收車，再準備明天的班次。</span><span class="en" lang="en">What if Hengchun had a metro made of boars? In this browser prototype they pick up passengers along an elevated track and return to the depot for the next day.</span><span class="ja" lang="ja">恒春の電車がイノシシだったら？ 高架を走って乗客を乗せ、車庫で明日に備えるブラウザの試作です。</span><span class="ko" lang="ko">헝춘의 지하철이 멧돼지라면 어떨까요? 고가 선로를 따라 손님을 태우고 차고로 돌아와 다음 날 운행을 준비하는 웹 프로토타입이에요.</span></p>
+      <a class="more" href="https://beaverkit.io/p/WHsXJcrBoV9"><span class="zh">在 BeaverKit 試玩 ↗</span><span class="en" lang="en">Try it on BeaverKit ↗</span><span class="ja" lang="ja">BeaverKitで遊ぶ ↗</span><span class="ko" lang="ko">BeaverKit에서 플레이 ↗</span></a>
+    </div>
+  </article>
 </section>
 </main>
 <footer class="foot">
-  <div class="say" id="contact">
-    <h2><span class="zh">聯絡我</span><span class="en" lang="en">Contact</span></h2>
-    <p><span class="zh">接案和合作請寄信，其他事私訊 X。</span><span class="en" lang="en">Email me about projects and collabs. For anything else, DM me on X.</span></p>
-    <div class="mail">
-      <a href="mailto:chris58530@gmail.com">chris58530@gmail.com</a>
-      <button type="button" class="copy" data-copy="chris58530@gmail.com"><span class="zh">複製</span><span class="en" lang="en">Copy</span></button>
-    </div>
-    <ul class="social">
-      <li><a href="https://x.com/chris58520" target="_blank" rel="noopener">X</a></li>
-      <li><a href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="https://github.com/chris58530" target="_blank" rel="noopener">GitHub</a></li>
-    </ul>
+  <div class="foot-contact" id="contact">
+    <a href="index.html#contact"><span class="zh">找我聊聊</span><span class="en" lang="en">Say hello</span><span class="ja" lang="ja">気軽にひとこと</span><span class="ko" lang="ko">얘기 나눠요</span></a>
+    <a href="https://x.com/chris58520">X</a> <a href="mailto:chris58530@gmail.com">Email</a>
   </div>
   <div class="legal">
-    <span><span class="zh">© 2026 Chris Su，台灣製作</span><span class="en" lang="en">© 2026 Chris Su, made in Taiwan</span></span>
-    <nav aria-label="App support">
-      <span><span class="zh">App 支援與隱私權：</span><span class="en" lang="en">App support &amp; privacy:</span></span>
-      <a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">FameSim</span></a>
+    <span><span class="zh">© 2026 Chris Su，台灣製作</span><span class="en" lang="en">© 2026 Chris Su, made in Taiwan</span><span class="ja" lang="ja">© 2026 Chris Su　台湾にて制作</span><span class="ko" lang="ko">© 2026 Chris Su · 대만에서 만들었어요</span></span>
+    <nav aria-label="App 支援與隱私權">
+      <span><span class="zh">App 支援與隱私權：</span><span class="en" lang="en">App support &amp; privacy:</span><span class="ja" lang="ja">アプリのサポートとプライバシー：</span><span class="ko" lang="ko">앱 지원 및 개인정보 보호:</span></span>
+      <a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">SaiDay</span><span class="ja" lang="ja">SaiDay</span><span class="ko" lang="ko">SaiDay</span></a>
       <a href="apps.html#beavernote">BeaverNote</a>
       <a href="apps.html#beaverkit">BeaverKit</a>
     </nav>
   </div>
 </footer>
-<script src="assets/site.js?v=6"></script>
 </body>
 </html>

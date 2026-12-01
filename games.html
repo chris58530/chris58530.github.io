@@ -2,99 +2,14 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>遊戲 · ChrisSu</title>
-<meta name="description" content="Games by Chris Su (小仔) and small teams, built in Unity: Bear Warrior, SnekGame, ZombieCity.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://chris58530.github.io/games.html">
-<meta property="og:title" content="遊戲 · ChrisSu">
-<meta property="og:description" content="Games by Chris Su (小仔) and small teams, built in Unity: Bear Warrior, SnekGame, ZombieCity.">
-<meta property="og:image" content="https://chris58530.github.io/assets/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@chris58520">
-<meta name="theme-color" content="#FFFFFF">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=6">
-<script>try{var l=localStorage.getItem('lang');if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.documentElement.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant':'en';}catch(e){document.documentElement.dataset.lang='zh';}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>遊戲作品 · ChrisSu</title>
+<link rel="canonical" href="https://chris58530.github.io/apps.html">
+<script>
+  const section = ['#bearwarrior', '#ponpon', '#contact'].includes(location.hash) ? location.hash : '#games';
+  location.replace('apps.html' + location.search + section);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=apps.html#games"></noscript>
 </head>
-<body>
-<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en" lang="en">Skip to content</span></a>
-<header class="bar">
-  <div class="bar-in">
-    <a class="me" href="index.html">Chris Su</a>
-    <nav class="pages" aria-label="Pages">
-      <a href="index.html"><span class="zh">首頁</span><span class="en" lang="en">Home</span></a>
-      <a href="daily.html"><span class="zh">日常</span><span class="en" lang="en">Daily</span></a>
-      <a href="apps.html" aria-current="page"><span class="zh">專案</span><span class="en" lang="en">Projects</span></a>
-      <a href="about.html"><span class="zh">關於</span><span class="en" lang="en">About</span></a>
-    </nav>
-    <button class="lang" type="button" id="lang"><span class="zh">EN</span><span class="en" lang="en">中文</span></button>
-  </div>
-</header>
-<main id="main">
-<header class="page-head">
-  <h1><span class="zh">遊戲</span><span class="en" lang="en">Games</span></h1>
-  <p><span class="zh">跟小團隊一起用 Unity 做的遊戲。</span><span class="en" lang="en">Games I made in Unity with small teams.</span></p>
-</header>
-<article class="feature" id="bearwarrior">
-  <img src="assets/games/bearwarrior.webp" alt="Bear Warrior 遊戲畫面" width="1200" height="675">
-  <div class="feature-text">
-    <h2>Bear Warrior</h2>
-    <p><span class="zh">揮劍小熊的 3D 動作冒險，還有大型 Boss 戰。這是我們規模最大的團隊作品。</span><span class="en" lang="en">A 3D action adventure starring a sword-swinging bear, with big boss fights. Our largest team project.</span></p>
-    <ul class="facts"><li>Unity</li><li>3D</li><li><span class="zh">5 人團隊</span><span class="en" lang="en">Team of 5</span></li><li>2023–2024</li></ul>
-  </div>
-</article>
-<div class="games">
-  <article class="game" id="snekgame">
-    <div class="pic"><img src="assets/games/snekgame.webp" alt="SnekGame 標題畫面" loading="lazy"></div>
-    <h2>SnekGame</h2>
-    <p><span class="zh">多人連線貪食蛇，支援 iPhone、Android 和網頁。</span><span class="en" lang="en">Multiplayer snake on iPhone, Android and the web.</span></p>
-    <ul class="facts"><li>Unity</li><li>Photon Fusion</li><li><span class="zh">4 人團隊</span><span class="en" lang="en">Team of 4</span></li><li>2025–2026</li></ul>
-  </article>
-  <article class="game" id="zombiecity">
-    <div class="pic"><img src="assets/games/zombiecity.webp" alt="ZombieCity 遊戲畫面" loading="lazy"></div>
-    <h2>ZombieCity</h2>
-    <p><span class="zh">開著露營車闖進殭屍城市，升級基地、撐過一波波屍潮。</span><span class="en" lang="en">Drive a camper van into a zombie city, upgrade your base and survive the waves.</span></p>
-    <ul class="facts"><li>Unity</li><li>2D</li><li><span class="zh">3 人團隊</span><span class="en" lang="en">Team of 3</span></li><li>2025</li></ul>
-  </article>
-</div>
-<section class="sub" aria-labelledby="jam-h">
-  <h2 id="jam-h"><span class="zh">網頁遊戲</span><span class="en" lang="en">Web games</span></h2>
-  <p class="sub-lead"><span class="zh">Game Jam 作品，可以直接在瀏覽器玩。</span><span class="en" lang="en">Game jam entries you can play right in the browser.</span></p>
-  <ul class="list">
-    <li><h3><a href="https://chris58530.github.io/the-substation/the-substation.html" target="_blank" rel="noopener">The Substation</a></h3></li>
-    <li><h3><a href="https://chris58530.github.io/noon-harvest/noon-harvest.html" target="_blank" rel="noopener">Noon Harvest</a></h3></li>
-  </ul>
-</section>
-</main>
-<footer class="foot">
-  <div class="say" id="contact">
-    <h2><span class="zh">聯絡我</span><span class="en" lang="en">Contact</span></h2>
-    <p><span class="zh">接案和合作請寄信，其他事私訊 X。</span><span class="en" lang="en">Email me about projects and collabs. For anything else, DM me on X.</span></p>
-    <div class="mail">
-      <a href="mailto:chris58530@gmail.com">chris58530@gmail.com</a>
-      <button type="button" class="copy" data-copy="chris58530@gmail.com"><span class="zh">複製</span><span class="en" lang="en">Copy</span></button>
-    </div>
-    <ul class="social">
-      <li><a href="https://x.com/chris58520" target="_blank" rel="noopener">X</a></li>
-      <li><a href="https://www.instagram.com/chris58510/" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="https://github.com/chris58530" target="_blank" rel="noopener">GitHub</a></li>
-    </ul>
-  </div>
-  <div class="legal">
-    <span><span class="zh">© 2026 Chris Su，台灣製作</span><span class="en" lang="en">© 2026 Chris Su, made in Taiwan</span></span>
-    <nav aria-label="App support">
-      <span><span class="zh">App 支援與隱私權：</span><span class="en" lang="en">App support &amp; privacy:</span></span>
-      <a href="apps.html#famesim"><span class="zh">曬日子</span><span class="en" lang="en">FameSim</span></a>
-      <a href="apps.html#beavernote">BeaverNote</a>
-      <a href="apps.html#beaverkit">BeaverKit</a>
-    </nav>
-  </div>
-</footer>
-<script src="assets/site.js?v=6"></script>
-</body>
+<body><p><a href="apps.html#games">前往遊戲作品</a></p></body>
 </html>
