@@ -26,16 +26,31 @@
     });
   });
 
-  /* 首頁「最近在忙」：讀曬日子網站的 feed.json，讀不到就留預設文字 */
+  /* 「日常」：讀曬日子網站的 feed.json，讀不到就留預設文字 */
   var nowText = document.getElementById('now-text');
-  if (nowText) {
+  var logEl = document.getElementById('log');
+  if (nowText || logEl) {
     var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var pair = function (o) { return '<span class="zh">' + esc(o.zh || o.en) + '</span><span class="en" lang="en">' + esc(o.en || o.zh) + '</span>'; };
+    var md = function (d) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ''); return m ? (+m[2]) + '/' + (+m[3]) : ''; };
     fetch('https://saidayapp.web.app/feed.json', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
-        var s = data && data.chris && data.chris.status;
-        if (!s || (!s.zh && !s.en)) return;
-        nowText.innerHTML = '<span class="zh">' + esc(s.zh || s.en) + '</span><span class="en" lang="en">' + esc(s.en || s.zh) + '</span>';
+        var c = data && data.chris;
+        if (!c) return;
+        var s = c.status;
+        if (nowText && s && (s.zh || s.en)) {
+          nowText.innerHTML = pair(s);
+          var up = document.getElementById('now-date'), d = md(data.updated);
+          if (up && d) up.innerHTML = '<span class="zh"> · ' + d + ' 更新</span><span class="en" lang="en"> · updated ' + d + '</span>';
+        }
+        var log = (c.log || []).filter(function (e) { return e && (e.zh || e.en); });
+        if (logEl && log.length) {
+          var n = +logEl.dataset.limit || log.length;
+          logEl.innerHTML = log.slice(0, n).map(function (e) {
+            return '<li><time datetime="' + esc(e.date) + '">' + md(e.date) + '</time><p>' + pair(e) + '</p></li>';
+          }).join('');
+        }
       })
       .catch(function () {});
   }
